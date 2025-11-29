@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>quinnportfolio</title>
+    <link rel="stylesheet" type="text/css" href="../portfolio.css">
+    <link rel="shortcut icon" href="../hearticon.png" type="image/x-icon">
+    <script src="../portfolio.js"></script>
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="title">
+            <img src="../pinkheart.png" alt="pink heart" width="100" height="86">
+            <h1>Quinn's Pretty Pink Portfolio Page</h1>
+            <img src="../pinkheart.png" alt="pink heart" width="100" height="86">
+        </div>
+        <div class="tabs">
+            <div class="tab"><a href="../mainpage.html">Homepage</a></div>
+            <div class="tab"><a href="page01.html">About Me</a></div>
+            <div class="tab"><a href="page02.html">Showcase</a></div>
+            <div class="tab">PokéDex</div>
+        </div>
+
+    </div>
+
+    <div class="content">
+        <div class="pagetitle">
+            <h2> PokéDex </h2>
+        </div>
+
+        <div class="pagecontent">
+            <input id="pokename" type="text" onkeyup = getPokemon(this) placeholder="Enter Pokemon Name">
+            <button onclick="getPokemon()">Search PokéDex</button>
+            <br>
+
+            Pokémon Name: <span id="pokemonname">X</span> <br>
+            <img src="" alt="sprite of pokemon" id="pokemonSprite"> <br>
+            Dex #: <span id="dexnum">X</span>
+            <div class="statblock">
+                <table>
+                    <tr> <th colspan="2">Base Stats</th> </tr>
+                    <tr> <th>HP</th><th id="hp"><span id="pokehp">X</span></th></tr>
+                    <tr> <th>ATK</th><th id="atk"><span id="pokeatk">X</span></th></tr>
+                    <tr> <th>DEF</th><th id="def"><span id="pokedef">X</span></th></tr>
+                    <tr> <th>SP. ATK</th><th id="satk"><span id="pokesatk">X</span></th></tr>
+                    <tr> <th>SP. DEF</th><th id="sdef"><span id="pokesdef">X</span></th></tr>
+                    <tr> <th>SPD</th><th id="spd"><span id="pokespd">X</span></th></tr>
+                </table>
+            </div>
+            <h3>Instructions</h3>
+            Type in the name of a Pokémon to view its sprite and base stats.
+            All spaces should be replaced with a "-".
+            Regional variants and alternate forms should be formated as [name]-[region]-[form].
+            e.g. "Darmanitan-Galar-Zen" will show Galarian Darmanitan in its Zen Mode form.
+    </div>
+</body>
+
+</html>

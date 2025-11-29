@@ -1,0 +1,101 @@
+.header {
+    position: fixed; /*I made the header fixed. Although it's not super apparent right now, if the portfolio page had more content on it, even if you scrolled down, the header would stay visible so you could easily change tabs*/
+    width: 99%; /*I initially had this set to 100%, but it caused the right border to go off the edge of the page, even with border-box on, but changing to 99% worked*/
+    border-style: ridge;
+    border-width: 8px;
+    border-color: pink;
+    box-sizing: border-box;
+    margin: auto;
+    background-color: lavenderblush;
+    z-index:1;
+}
+
+.title {
+    display: flex; /*I needed to mess around a little with how I formatted the title of the header to make it so both the text and the heart images were centered*/
+    justify-content: center;
+    align-items: center;
+    padding: initial;
+}
+
+h1 {
+    color: hotpink;
+    text-align: center;
+    font-size: 3em; /*want to be sure the title text is the biggest on the page no matter what*/
+    margin: 48px;
+    font-family: 'Courier New';
+}
+
+.tabs {
+    background-color: snow; /*a very subtle color change, but it looked nicer next to the pinks than a plain white*/
+    display: flex;
+    align-items: stretch;
+}
+
+.tab {
+    flex-basis: 25%; /*allowed for the 4 tabs to always be equal sized and next to each other, regardless of the size of the window or platform*/
+    border-width: 4px;
+    border-color: pink;
+    background-color: snow;
+    color: lightpink;
+    text-align: center;
+    font-size: 2em;
+    font-family: 'Courier New';
+    font-weight: bold;
+}
+
+a {
+    color: lightpink;
+}
+
+.content {
+    position: relative;
+    top: 220px; /*had to move the content down on the page so that it would show up below the fixed header but could still move under it if you scrolled down*/
+    z-index:0;
+}
+
+.pagetitle {
+    border-style: dotted;
+    border-color: palevioletred;
+    border-width: 4px;
+    margin: 8px;
+    background-color: lavenderblush;
+    z-index:0;
+}
+
+.pagecontent {
+    border-style: dotted;
+    border-color: mediumvioletred;
+    border-width: 4px;
+    margin: 8px;
+    background-color: lavenderblush;
+    text-align: center;
+    color: black;
+    font-size: 1.5em;
+    font-family: 'Courier New';
+    padding: 2%;
+    z-index:0;
+}
+
+h2 {
+    color: hotpink;
+    text-align: center;
+    font-size: 2.5em; /*I wanted the title for each individual page to be smaller than the portfolio's title, but still bigger than anything else*/
+    font-family: 'Courier New';
+}
+
+.statblock {
+    display:flex;
+    justify-content:center;
+    background-color: lavenderblush;
+    text-align:center;
+    color:black;
+    font-size: 1em;
+    z-index:0;
+}
+
+h3 {
+    color: palevioletred;
+    text-align: center;
+    font-size: 2em;
+    font-family: 'Courier New';
+}
